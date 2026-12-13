@@ -8,8 +8,15 @@ decisions, reverse mortgages excluded) plus dated, machine-readable US mortgage 
 served to AI agents over MCP. Every figure returns with its period, population and program
 scope, a use contract, and a receipt that can be verified later.
 
-**The red line:** every figure is a historical aggregate. This server never accepts borrower
-details and never returns an individual approval prediction.
+**Listed in the Claude connectors directory** (13 December 2026).
+
+**The red line:** every figure is a historical aggregate. This server never returns an individual approval
+prediction and asks for no name, account number or Social Security number. Three calculators use figures a
+user chooses to type about a loan (rate, amount, fees; an optional credit score number in `where_car_loan_sits`;
+an optional hourly wage in `true_cost_of_loan`) only to compute the answer; they are not stored.
+
+Why a dated source matters, measured on 30 questions about amounts that change around 1 January 2027:
+[financeratecalc.com/mcp-server.html](https://financeratecalc.com/mcp-server.html).
 
 ## Remote endpoint (no install, no key)
 
